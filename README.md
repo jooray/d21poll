@@ -9,7 +9,6 @@ One question, many options. Voters give a limited number of pluses and optionall
 **Related projects**
 
 - [nowhere-webxdc](https://github.com/jooray/nowhere-webxdc): the nowhere offline URL renderer as a WebXDC app for Delta Chat
-- [html-resource-embedder](https://github.com/jooray/html-resource-embedder): embed media, JS and CSS into one self-contained HTML file
 
 **Full project showcase:** [D21 Poll in my project showcase](https://juraj.bednar.io/showcase/#MSG-05), or [all my projects](https://juraj.bednar.io/showcase/).
 
